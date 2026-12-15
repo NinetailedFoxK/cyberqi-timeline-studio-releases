@@ -1,0 +1,19 @@
+{
+  "version": "2.7.4",
+  "publishedAt": "2026-12-15 18:28",
+  "downloadUrl": "https://github.com/NinetailedFoxK/cyberqi-timeline-studio-releases/releases/download/v2.7.4/CyberQi_Timeline_Studio_v2.7.4_app.zip",
+  "mirrors": [
+    "https://gh-proxy.com/https://github.com/NinetailedFoxK/cyberqi-timeline-studio-releases/releases/download/v2.7.4/CyberQi_Timeline_Studio_v2.7.4_app.zip",
+    "https://ghfast.top/https://github.com/NinetailedFoxK/cyberqi-timeline-studio-releases/releases/download/v2.7.4/CyberQi_Timeline_Studio_v2.7.4_app.zip",
+    "https://github.com/NinetailedFoxK/cyberqi-timeline-studio-releases/releases/download/v2.7.4/CyberQi_Timeline_Studio_v2.7.4_app.zip"
+  ],
+  "sha256": "88c02e53b91d010063132c91cfcdb0c7bd804ab813b32adc1c2788b86ecdd105",
+  "fileSize": 1721242,
+  "notes": [
+    "全新现代黑曜石 Studio 界面：全面放大字号、圆角卡片与更高对比度",
+    "新增 50 步时间轴撤销/重做（⌘Z / Ctrl+Z 与 ⇧⌘Z）及剪辑高频快捷键",
+    "时间轴工具栏新增选中镜头快捷操作条（前移 / 后移 / 锁定 / 复制 / 删除）",
+    "内置软件内一键检查更新与自动重启升级（仅下载约 2 MB 程序本体）",
+    "完整保留单帧精准对齐（trimFrames）与 4.2s 无损音效结尾"
+  ]
+}
